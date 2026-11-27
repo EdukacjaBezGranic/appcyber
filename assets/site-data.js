@@ -5,6 +5,26 @@ window.portalSiteData = {
   },
   "news": [
     {
+      "id": "pierwszy-kwartal-szkolen-2026",
+      "date": "2026-11-27",
+      "published": true,
+      "category": "Raport z projektu",
+      "categoryEn": "Project report",
+      "title": "Pierwszy kwartał szkoleń „Edukacja bez granic” w liczbach",
+      "titleEn": "Education Without Borders: the first three months of training",
+      "lead": "Od września do listopada 2026 r. odnotowaliśmy 208 udziałów w trzech programach szkoleniowych. Najwięcej osób wybrało edukację medialną, a 99,3% ankietowanych poleciłoby szkolenie innym.",
+      "leadEn": "From September to November 2026, we recorded 208 participations across three training programmes. Media literacy attracted the largest group, and 99.3% of respondents would recommend their training to others.",
+      "body": "Dziewięć osób z kadry WUP w Katowicach wzięło udział w mobilności edukacyjnej Erasmus+. Po powrocie wspólnie przygotowaliśmy trzy programy dla pracowników urzędów pracy. Od września prowadziliśmy zajęcia dla zespołu WUP, a w październiku dołączyły koleżanki i koledzy z urzędów powiatowych. Dziś te warsztaty są częścią naszej stałej oferty.",
+      "bodyEn": "Nine members of the Katowice office took part in Erasmus+ learning mobility. Back in Poland we developed three programmes for labour office staff. Workshops began with our own team in September and opened to district offices in October. All three are now part of our regular offer.",
+      "image": "grafiki/logo-projektu-wide.png",
+      "imageAlt": "Logo projektu „Edukacja bez granic”",
+      "imageAltEn": "Education Without Borders project logo",
+      "imageMode": "logo",
+      "showImageCaptions": false,
+      "gallery": [],
+      "theme": "summary"
+    },
+    {
       "id": "grywalizacja-2026-11-27",
       "date": "2026-11-27",
       "published": true,
@@ -34,6 +54,16 @@ window.portalSiteData = {
           "src": "grafiki/aktualnosci/2026-11-27-grywalizacja/agenda.webp",
           "alt": "Program szkolenia z grywalizacji na ekranie obok baneru WUP w Katowicach.",
           "altEn": "The gamification training agenda beside the WUP Katowice banner."
+        },
+        {
+          "src": "grafiki/aktualnosci/2026-11-27-grywalizacja/praca-z-kartami.webp",
+          "alt": "Uczestniczki szkolenia pracują z kartami zadań przy wspólnym stole.",
+          "altEn": "Workshop participants work on task sheets around a table."
+        },
+        {
+          "src": "grafiki/aktualnosci/2026-11-27-grywalizacja/chlopska-szkola-biznesu.webp",
+          "alt": "Prowadząca prezentuje ekonomiczną grę planszową „Chłopska Szkoła Biznesu”.",
+          "altEn": "The trainer presents the economics board game “Chłopska Szkoła Biznesu”."
         }
       ]
     },

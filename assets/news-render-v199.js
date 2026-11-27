@@ -58,6 +58,11 @@
     const coverCaption = post.showImageCaptions === false ? '' : `<figcaption>${escapeHtml(caption)}</figcaption>`;
     articleRoot.innerHTML = `<article class="news-article${articleTheme}"><div class="news-media-column"><figure class="news-cover">${coverMedia}${coverCaption}</figure>${galleryHtml(post)}</div><div class="news-copy"><div class="news-meta"><span>${escapeHtml(local(post, 'category'))}</span><time datetime="${escapeHtml(post.date)}">${escapeHtml(dateLabel(post.date))}</time></div><h2>${escapeHtml(local(post, 'title'))}</h2><p class="news-lead">${post.boldLead ? `<strong>${lead}</strong>` : lead}</p><div class="news-body">${String(local(post, 'body')).split(/\n\s*\n/).filter(Boolean).map(paragraph => `<p>${formatParagraph(paragraph)}</p>`).join('')}</div></div></article>`;
 
+    if (post.id === 'pierwszy-kwartal-szkolen-2026') {
+      const template = document.getElementById('quarter-report-' + language());
+      if (template) articleRoot.querySelector('.news-copy').append(template.content.cloneNode(true));
+    }
+
     const archive = allPosts.map(item => {
       const itemTheme = item.theme ? ` is-${escapeHtml(item.theme)}` : '';
       const itemImageMode = item.imageMode ? ` is-${escapeHtml(item.imageMode)}` : '';
