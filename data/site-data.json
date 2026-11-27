@@ -1174,11 +1174,13 @@
       "color": "#0d4f96",
       "image": "grafiki/gamifikacja.jpg",
       "logo": "grafiki/logo-projektu-symbol-transparent.png",
-      "open": true,
-      "registrationClosed": false,
-      "link": "https://forms.gle/4dZhXzMVVTKNPKrXA",
-      "button": "Zapisz się",
-      "calendarOnly": true
+      "open": false,
+      "registrationClosed": true,
+      "link": "",
+      "button": "Zapisy zamknięte",
+      "calendarOnly": true,
+      "completed": true,
+      "newsId": "grywalizacja-2026-11-27"
     },
     {
       "id": "komunikacja-2026-11-17",
@@ -1231,6 +1233,57 @@
       "registrationClosed": true,
       "button": "Zapisy zamknięte",
       "calendarOnly": true
+    },
+    {
+      "id": "fake-news-2026-12-18",
+      "group": "new",
+      "source": "Projekt Edukacja bez granic",
+      "title": "Edukacja medialna, fake news i krytyczne myślenie",
+      "shortTitle": "Edukacja medialna",
+      "date": "2026-12-18",
+      "calendarColor": "#16877f",
+      "tone": "cyan",
+      "time": "",
+      "place": "",
+      "audience": "Doradcy, w tym doradcy szkolni",
+      "audienceTag": "Doradcy",
+      "description": [
+        "Szkolenie pomaga rozpoznawać mechanizmy dezinformacji i manipulacji oraz świadomie oceniać wiarygodność informacji.",
+        "Uczestnicy poznają sposoby sprawdzania źródeł, kontekstu i treści, a także zasady krytycznego korzystania z informacji w środowisku cyfrowym."
+      ],
+      "color": "#16877f",
+      "image": "grafiki/fake-news.jpg",
+      "logo": "grafiki/logo-projektu-symbol-transparent.png",
+      "open": false,
+      "registrationClosed": true,
+      "link": "",
+      "button": "Zapisy zamknięte",
+      "calendarOnly": true
+    },
+    {
+      "id": "ai-2026-12-11",
+      "group": "other",
+      "source": "WUP Katowice",
+      "title": "Sztuczna inteligencja w pracy doradcy zawodowego",
+      "shortTitle": "AI dla doradców",
+      "date": "2026-12-11",
+      "time": "",
+      "place": "",
+      "audience": "Doradcy, w tym doradcy szkolni",
+      "description": [
+        "Praktyczne zastosowania sztucznej inteligencji w pracy doradców zawodowych, w tym doradców szkolnych."
+      ],
+      "color": "#7c3aed",
+      "image": "grafiki/ai.webp",
+      "logo": "",
+      "open": false,
+      "link": "",
+      "button": "Zapisy zamknięte",
+      "audienceTag": "Doradcy",
+      "calendarColor": "#7c3aed",
+      "tone": "cyan",
+      "calendarOnly": true,
+      "registrationClosed": true
     }
   ]
 }

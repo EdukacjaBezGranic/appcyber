@@ -60,6 +60,7 @@
 
   const audienceBadgeLabel = (training) => {
     const tag = String(training.audienceTag || '').trim().toUpperCase();
+    if (tag === 'DORADCY') return training.audience;
     if (tag === 'WUP') return 'Szkolenie dla pracowników WUP';
     if (tag === 'PUP') return 'Szkolenie dla pracowników PUP';
     if (tag === 'PUP+WUP' || tag === 'WUP+PUP') return 'Szkolenie dla pracowników PUP i WUP';
