@@ -48,8 +48,15 @@
     const coverMedia = post.imageMode === 'logo'
       ? `<div class="news-cover-button${imageMode}"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(caption)}"></div>`
       : `<button class="news-cover-button${imageMode}" type="button" data-news-image="${escapeHtml(post.image)}" data-news-alt="${escapeHtml(caption)}"><img src="${escapeHtml(post.image)}" alt="${escapeHtml(caption)}"></button>`;
+    const emphasis = language() === 'en' ? post.bodyEmphasisEn : post.bodyEmphasis;
+    function formatParagraph(paragraph) {
+      const prefix = emphasis?.find(text => paragraph.replace(/\u00a0/g, ' ').startsWith(text));
+      if (!prefix) return escapeHtml(paragraph);
+      return `<strong>${escapeHtml(paragraph.slice(0, prefix.length))}</strong>${escapeHtml(paragraph.slice(prefix.length))}`;
+    }
+    const lead = escapeHtml(local(post, 'lead'));
     const coverCaption = post.showImageCaptions === false ? '' : `<figcaption>${escapeHtml(caption)}</figcaption>`;
-    articleRoot.innerHTML = `<article class="news-article${articleTheme}"><div class="news-media-column"><figure class="news-cover">${coverMedia}${coverCaption}</figure>${galleryHtml(post)}</div><div class="news-copy"><div class="news-meta"><span>${escapeHtml(local(post, 'category'))}</span><time datetime="${escapeHtml(post.date)}">${escapeHtml(dateLabel(post.date))}</time></div><h2>${escapeHtml(local(post, 'title'))}</h2><p class="news-lead">${escapeHtml(local(post, 'lead'))}</p><div class="news-body">${String(local(post, 'body')).split(/\n\s*\n/).filter(Boolean).map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('')}</div></div></article>`;
+    articleRoot.innerHTML = `<article class="news-article${articleTheme}"><div class="news-media-column"><figure class="news-cover">${coverMedia}${coverCaption}</figure>${galleryHtml(post)}</div><div class="news-copy"><div class="news-meta"><span>${escapeHtml(local(post, 'category'))}</span><time datetime="${escapeHtml(post.date)}">${escapeHtml(dateLabel(post.date))}</time></div><h2>${escapeHtml(local(post, 'title'))}</h2><p class="news-lead">${post.boldLead ? `<strong>${lead}</strong>` : lead}</p><div class="news-body">${String(local(post, 'body')).split(/\n\s*\n/).filter(Boolean).map(paragraph => `<p>${formatParagraph(paragraph)}</p>`).join('')}</div></div></article>`;
 
     const archive = allPosts.map(item => {
       const itemTheme = item.theme ? ` is-${escapeHtml(item.theme)}` : '';

@@ -5,6 +5,39 @@
   },
   "news": [
     {
+      "id": "grywalizacja-2026-11-27",
+      "date": "2026-11-27",
+      "published": true,
+      "category": "Z życia projektu",
+      "categoryEn": "Project news",
+      "title": "Grywalizacja i Game-Based Learning na zakończenie listopadowego cyklu szkoleń",
+      "titleEn": "Gamification and Game-Based Learning close the November training series",
+      "lead": "Dziś, 27 listopada, w Wojewódzkim Urzędzie Pracy w Katowicach trwa szkolenie z zakresu grywalizacji i Game-Based Learning, które kończy listopadowy cykl szkoleń realizowanych w ramach projektu „Edukacja bez granic”.",
+      "leadEn": "Today, 27 November, the Voivodeship Labour Office in Katowice is hosting a session on gamification and game-based learning, the final event in the November training series organised under the Education Without Borders project.",
+      "body": "Podczas spotkania uczestnicy poznają możliwości wykorzystania mechanizmów znanych z gier w działaniach edukacyjnych i codziennej pracy zawodowej. Szczególną uwagę poświęcamy sposobom zwiększania motywacji, aktywności i zaangażowania uczestników szkoleń oraz warsztatów.\n\nOmawiamy również praktyczne rozwiązania, które pozwalają urozmaicić tradycyjne metody nauczania, wspierać współpracę i zachęcać do aktywnego zdobywania wiedzy.\n\nDzisiejsze szkolenie zamyka serię listopadowych spotkań, podczas których rozwijaliśmy kompetencje z zakresu edukacji medialnej, fake news i krytycznego myślenia, wystąpień publicznych i storytellingu oraz grywalizacji.\n\nRealizowane szkolenia stanowią kontynuację działań rozpoczętych we wrześniu i służą upowszechnianiu wiedzy oraz doświadczeń zdobytych podczas międzynarodowej mobilności edukacyjnej. Opracowane programy są sukcesywnie wykorzystywane w pracy z kolejnymi grupami uczestników, wspierając rozwój kompetencji pracowników publicznych służb zatrudnienia.\n\nProjekt „Edukacja bez granic” finansowany jest ze środków programu Erasmus+.",
+      "bodyEn": "Participants are exploring how to use game mechanics in education and at work. We are looking at ways to motivate people and encourage them to take an active part in training sessions and workshops.\n\nWe are also discussing practical ways to bring variety to traditional teaching, support cooperation and encourage active learning.\n\nToday’s session closes the November series, which covered media literacy, fake news and critical thinking, public speaking and storytelling, and gamification.\n\nThe training builds on activities launched in September and shares knowledge and experience gained during international learning mobility. We are using the programmes with successive groups to help public employment service staff develop their skills.\n\nThe Education Without Borders project is funded by the Erasmus+ programme.",
+      "boldLead": true,
+      "bodyEmphasis": [
+        "Dzisiejsze szkolenie zamyka serię listopadowych spotkań",
+        "Projekt „Edukacja bez granic” finansowany jest ze środków programu Erasmus+."
+      ],
+      "bodyEmphasisEn": [
+        "Today’s session closes the November series",
+        "The Education Without Borders project is funded by the Erasmus+ programme."
+      ],
+      "image": "grafiki/aktualnosci/2026-11-27-grywalizacja/sala.webp",
+      "imageAlt": "Uczestnicy przy wspólnym stole przed ekranem z programem szkolenia.",
+      "imageAltEn": "Participants seated around a table facing the training agenda.",
+      "showImageCaptions": false,
+      "gallery": [
+        {
+          "src": "grafiki/aktualnosci/2026-11-27-grywalizacja/agenda.webp",
+          "alt": "Program szkolenia z grywalizacji na ekranie obok baneru WUP w Katowicach.",
+          "altEn": "The gamification training agenda beside the WUP Katowice banner."
+        }
+      ]
+    },
+    {
       "id": "storytelling-ktory-zostaje-2026-11-17",
       "date": "2026-11-17",
       "published": true,
