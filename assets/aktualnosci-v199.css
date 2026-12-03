@@ -120,7 +120,3 @@
   .news-article:not(.is-summary){display:grid;}
   .news-article:not(.is-summary) .news-media-column{float:none;width:auto;margin:0;}
 }
-
-.quarter-report h3{margin:1.6em 0 .55em}.quarter-report table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.quarter-report th,.quarter-report td{padding:.55em .28em;border-bottom:1px solid #bccbd1;text-align:right}.quarter-report th:first-child{text-align:left}.quarter-report tfoot{font-weight:700}.quarter-report li{margin:.6em 0}.quarter-report blockquote{margin:1em 0;padding:.3em 1em;border-left:3px solid #15877d}.quarter-report blockquote footer{font-size:.82em;margin-top:.4em}.quarter-report .public-btn{margin-top:.75em}
-
-.quarter-report{clear:both;padding-top:1px;line-height:1.6}.quarter-report .qr-chart{margin:1.2rem 0;padding:clamp(16px,3vw,32px);background:#f0f7f7;color:#203744;border-radius:16px}.qr-chart figcaption,.qr-topic h4{font-size:1.22rem;font-weight:750}.qr-row{margin:1rem 0}.qr-row>div:first-child{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.qr-row b{white-space:nowrap;font-variant-numeric:tabular-nums}.qr-track{height:12px;display:flex;background:#dce6e8;border-radius:8px;overflow:hidden;margin:.4rem 0}.qr-track i:first-child{background:#135d79}.qr-track i+i{background:#46a58d}.qr-rating i:first-child{background:#126d71}.qr-topic{border-top:1px solid #c4d5d6;padding:.8rem 0}.qr-topic h4{margin:.4rem 0}.qr-topic blockquote{background:#f3f7f7;color:#213d45;padding:.75em 1em}.quarter-report small{font-size:.9rem}

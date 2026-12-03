@@ -60,7 +60,6 @@
 
   const audienceBadgeLabel = (training) => {
     const tag = String(training.audienceTag || '').trim().toUpperCase();
-    if (tag === 'DORADCY') return training.audience;
     if (tag === 'WUP') return 'Szkolenie dla pracowników WUP';
     if (tag === 'PUP') return 'Szkolenie dla pracowników PUP';
     if (tag === 'PUP+WUP' || tag === 'WUP+PUP') return 'Szkolenie dla pracowników PUP i WUP';
@@ -102,7 +101,7 @@
           <img src="${escapeHtml(image)}" alt="${escapeHtml(title)}" loading="lazy">
         </figure>
         <div class="signup-training-content">
-          <span class="signup-training-source">${escapeHtml(training.source || '')}</span>
+          ${training.source ? `<span class="signup-training-source">${escapeHtml(training.source)}</span>` : ''}
           <h3>${escapeHtml(title)}</h3>
           ${meta ? `<p class="signup-training-meta">${escapeHtml(meta)}</p>` : ''}
           ${audienceBadge ? `<span class="signup-training-audience-badge">${escapeHtml(audienceBadge)}</span>` : ''}
