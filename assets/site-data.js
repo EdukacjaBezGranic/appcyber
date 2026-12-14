@@ -5,6 +5,35 @@ window.portalSiteData = {
   },
   "news": [
     {
+      "id": "konferencja-upowszechnianie-2026-12-08",
+      "date": "2026-12-08",
+      "published": true,
+      "category": "Upowszechnianie rezultatów",
+      "categoryEn": "Dissemination",
+      "title": "Europejskie doświadczenia w praktyce. „Edukacja bez granic” na konferencji WUP Katowice",
+      "titleEn": "European experience in practice: Education Without Borders at the WUP Katowice conference",
+      "lead": "8 grudnia 2026 r. podczas konferencji organizowanej przez Wojewódzki Urząd Pracy w Katowicach przedstawiliśmy projekt „Edukacja bez granic”, jego dotychczasowe rezultaty oraz ofertę szkoleń opartą na doświadczeniach z mobilności Erasmus+.",
+      "leadEn": "On 8 December 2026, at a conference organised by the Voivodeship Labour Office in Katowice, we presented the Education Without Borders project, its results to date and training programmes developed from Erasmus+ mobility experience.",
+      "body": "Konferencja była okazją do pokazania, jak wiedza i umiejętności zdobyte przez pracowników WUP podczas zagranicznych mobilności są wykorzystywane w codziennej pracy i przekazywane kolejnym grupom odbiorców.\n\nPrzedstawiliśmy trzy obszary naszej oferty szkoleniowej: edukację medialną, rozpoznawanie fake newsów i krytyczne myślenie; wystąpienia publiczne i storytelling; a także grywalizację i Game-Based Learning. Zaprezentowaliśmy również dotychczasowe działania prowadzone dla pracowników wojewódzkiego i powiatowych urzędów pracy oraz przygotowane materiały i metody szkoleniowe.\n\nRezultaty projektu wykorzystujemy także w innych przedsięwzięciach WUP Katowice. Grudniowe szkolenia są częścią tych działań instytucji, a nie odrębnymi szkoleniami rozliczanymi w projekcie „Edukacja bez granic”. Od stycznia 2027 r. planujemy powrót do regularnego cyklu szkoleń projektowych.\n\nUpowszechnianie rezultatów to dla nas przede wszystkim dzielenie się sprawdzonymi rozwiązaniami. Dzięki temu doświadczenia zdobyte podczas międzynarodowych mobilności znajdują zastosowanie również poza bezpośrednimi działaniami projektu.",
+      "bodyEn": "The conference offered an opportunity to show how knowledge and skills gained by WUP staff during international mobility activities are being applied in everyday work and shared with new groups of learners.\n\nWe presented three areas of our training offer: media literacy, recognising fake news and critical thinking; public speaking and storytelling; and gamification and Game-Based Learning. We also highlighted training delivered for regional and district labour office staff, along with the resources and methods developed.\n\nThe project’s results are also used in other WUP Katowice initiatives. Training sessions held in December form part of those institutional activities rather than separate training sessions reported under Education Without Borders. We plan to resume the regular project training cycle in January 2027.\n\nFor us, disseminating results means sharing practical approaches that have already been tested, allowing experience gained through international mobility to benefit activities beyond the project itself.",
+      "image": "grafiki/aktualnosci/2026-12-08-konferencja/konferencja-sala.webp",
+      "imageAlt": "Uczestnicy konferencji organizowanej przez WUP Katowice 8 grudnia 2026 r.",
+      "imageAltEn": "Participants at the WUP Katowice conference on 8 December 2026.",
+      "showImageCaptions": false,
+      "gallery": [
+        {
+          "src": "grafiki/aktualnosci/2026-12-08-konferencja/prezentacja-projektu.webp",
+          "alt": "Prezentacja projektu „Edukacja bez granic” podczas konferencji.",
+          "altEn": "Presentation of the Education Without Borders project at the conference."
+        },
+        {
+          "src": "grafiki/aktualnosci/2026-12-08-konferencja/konferencja-prezentacja.webp",
+          "alt": "Prezentacja działań i oferty szkoleniowej WUP Katowice.",
+          "altEn": "Presentation of WUP Katowice activities and training offer."
+        }
+      ]
+    },
+    {
       "id": "pierwszy-kwartal-szkolen-2026",
       "date": "2026-11-27",
       "published": true,
@@ -1240,79 +1269,146 @@ window.portalSiteData = {
       "newsId": "storytelling-ktory-zostaje-2026-11-17"
     },
     {
-      "id": "media-literacy-kadra-kierownicza-2026-12-08",
+      "id": "grudzien-2026-02",
       "group": "new",
-      "source": "Projekt Edukacja bez granic",
+      "source": "",
+      "title": "SEL - Social and Emotional Learning",
+      "shortTitle": "SEL",
+      "date": "2026-12-02",
+      "calendarColor": "#16877f",
+      "tone": "cyan",
+      "time": "09:00 - 14:00",
+      "audience": "",
+      "description": [
+        "Szkolenie stacjonarne. Zapisy zamknięte."
+      ],
+      "color": "#16877f",
+      "image": "",
+      "logo": "",
+      "open": false,
+      "registrationClosed": true,
+      "link": "",
+      "button": "Zapisy zamknięte",
+      "calendarOnly": true
+    },
+    {
+      "id": "grudzien-2026-08",
+      "group": "new",
+      "source": "",
       "title": "Edukacja medialna, fake news i krytyczne myślenie",
       "shortTitle": "Media Literacy",
       "date": "2026-12-08",
       "calendarColor": "#16877f",
       "tone": "cyan",
       "time": "09:00 - 14:00",
-      "audience": "Szkolenie dla kadry kierowniczej WUP Katowice",
-      "audienceTag": "WUP",
+      "audience": "Szkolenie dla kadry kierowniczej",
       "description": [
-        "Szkolenie poświęcone świadomemu korzystaniu z informacji, rozpoznawaniu mechanizmów dezinformacji i ocenie wiarygodności źródeł.",
-        "Program obejmuje również rolę emocji i kontekstu w odbiorze treści oraz zasady krytycznego myślenia w środowisku informacyjnym."
+        "Szkolenie stacjonarne. Zapisy zamknięte."
       ],
       "color": "#16877f",
-      "image": "grafiki/fake-news.jpg",
-      "logo": "grafiki/logo-projektu-symbol-transparent.png",
-      "open": false,
-      "registrationClosed": true,
-      "button": "Zapisy zamknięte",
-      "calendarOnly": true
-    },
-    {
-      "id": "fake-news-2026-12-18",
-      "group": "new",
-      "source": "Projekt Edukacja bez granic",
-      "title": "Edukacja medialna, fake news i krytyczne myślenie",
-      "shortTitle": "Edukacja medialna",
-      "date": "2026-12-18",
-      "calendarColor": "#16877f",
-      "tone": "cyan",
-      "time": "",
-      "place": "",
-      "audience": "Doradcy, w tym doradcy szkolni",
-      "audienceTag": "Doradcy",
-      "description": [
-        "Szkolenie pomaga rozpoznawać mechanizmy dezinformacji i manipulacji oraz świadomie oceniać wiarygodność informacji.",
-        "Uczestnicy poznają sposoby sprawdzania źródeł, kontekstu i treści, a także zasady krytycznego korzystania z informacji w środowisku cyfrowym."
-      ],
-      "color": "#16877f",
-      "image": "grafiki/fake-news.jpg",
-      "logo": "grafiki/logo-projektu-symbol-transparent.png",
-      "open": false,
-      "registrationClosed": true,
-      "link": "",
-      "button": "Zapisy zamknięte",
-      "calendarOnly": true
-    },
-    {
-      "id": "ai-2026-12-11",
-      "group": "other",
-      "source": "WUP Katowice",
-      "title": "Sztuczna inteligencja w pracy doradcy zawodowego",
-      "shortTitle": "AI dla doradców",
-      "date": "2026-12-11",
-      "time": "",
-      "place": "",
-      "audience": "Doradcy, w tym doradcy szkolni",
-      "description": [
-        "Praktyczne zastosowania sztucznej inteligencji w pracy doradców zawodowych, w tym doradców szkolnych."
-      ],
-      "color": "#7c3aed",
-      "image": "grafiki/ai.webp",
+      "image": "",
       "logo": "",
       "open": false,
+      "registrationClosed": true,
       "link": "",
       "button": "Zapisy zamknięte",
-      "audienceTag": "Doradcy",
+      "calendarOnly": true,
+      "newsId": null
+    },
+    {
+      "id": "grudzien-2026-11",
+      "group": "new",
+      "source": "",
+      "title": "Edukacja medialna, fake newsy i krytyczne myślenie",
+      "shortTitle": "Edukacja medialna",
+      "date": "2026-12-11",
+      "calendarColor": "#16877f",
+      "tone": "cyan",
+      "time": "09:00 - 14:00",
+      "audience": "Pracownicy PSZ",
+      "description": [
+        "Szkolenie stacjonarne. Zapisy zamknięte."
+      ],
+      "color": "#16877f",
+      "image": "",
+      "logo": "",
+      "open": false,
+      "registrationClosed": true,
+      "link": "",
+      "button": "Zapisy zamknięte",
+      "calendarOnly": true,
+      "place": "Częstochowski Park Przemysłowo-Technologiczny, ul. Wały Dwernickiego 117/121, 42-200 Częstochowa"
+    },
+    {
+      "id": "grudzien-2026-16",
+      "group": "new",
+      "source": "",
+      "title": "SEL - Social and Emotional Learning",
+      "shortTitle": "SEL",
+      "date": "2026-12-16",
+      "calendarColor": "#16877f",
+      "tone": "cyan",
+      "time": "09:00 - 14:00",
+      "audience": "",
+      "description": [
+        "Szkolenie stacjonarne. Zapisy zamknięte."
+      ],
+      "color": "#16877f",
+      "image": "",
+      "logo": "",
+      "open": false,
+      "registrationClosed": true,
+      "link": "",
+      "button": "Zapisy zamknięte",
+      "calendarOnly": true
+    },
+    {
+      "id": "grudzien-2026-18",
+      "group": "new",
+      "source": "",
+      "title": "AI: teoria i praktyka",
+      "shortTitle": "AI",
+      "date": "2026-12-18",
       "calendarColor": "#7c3aed",
       "tone": "cyan",
+      "time": "09:00 - 14:00",
+      "audience": "Pracownicy PSZ",
+      "description": [
+        "Szkolenie stacjonarne. Zapisy zamknięte."
+      ],
+      "color": "#7c3aed",
+      "image": "",
+      "logo": "",
+      "open": false,
+      "registrationClosed": true,
+      "link": "",
+      "button": "Zapisy zamknięte",
       "calendarOnly": true,
-      "registrationClosed": true
+      "place": "WUP Katowice, ul. Sokolska 29, Katowice"
+    },
+    {
+      "id": "grudzien-2026-21",
+      "group": "new",
+      "source": "",
+      "title": "Wystąpienia publiczne i storytelling",
+      "shortTitle": "Wystąpienia publiczne",
+      "date": "2026-12-21",
+      "calendarColor": "#1f6f54",
+      "tone": "cyan",
+      "time": "09:00 - 14:00",
+      "audience": "Pracownicy PSZ",
+      "description": [
+        "Szkolenie stacjonarne. Zapisy zamknięte."
+      ],
+      "color": "#1f6f54",
+      "image": "",
+      "logo": "",
+      "open": false,
+      "registrationClosed": true,
+      "link": "",
+      "button": "Zapisy zamknięte",
+      "calendarOnly": true,
+      "place": "Częstochowski Park Przemysłowo-Technologiczny, ul. Wały Dwernickiego 117/121, 42-200 Częstochowa"
     }
   ]
 };

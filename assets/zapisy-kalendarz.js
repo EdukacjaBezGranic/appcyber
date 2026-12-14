@@ -156,6 +156,8 @@ function eventById(id) {
 }
 
 function relatedNews(event) {
+  // An explicitly empty newsId means this training has no dedicated report.
+  if (event && Object.prototype.hasOwnProperty.call(event, 'newsId') && !event.newsId) return null;
   const posts = Array.isArray(portalData.news) ? portalData.news.filter(post => post.published !== false) : [];
   if (event?.newsId) {
     const explicit = posts.find(post => post.id === event.newsId);
